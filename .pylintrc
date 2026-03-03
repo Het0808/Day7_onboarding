@@ -1,0 +1,23 @@
+[MASTER]
+ignore=onboarding_env
+persistent=yes
+
+[MESSAGES CONTROL]
+disable=
+    too-many-arguments,
+    too-few-public-methods
+
+[FORMAT]
+max-line-length=100
+
+[BASIC]
+variable-naming-style=snake_case
+function-naming-style=snake_case
+argument-naming-style=snake_case
+
+[DESIGN]
+max-args=7
+
+[REPORTS]
+reports=no
+score=yes
