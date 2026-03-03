@@ -13,3 +13,19 @@ This project implements a Developer Onboarding Script that verifies:
 ## How to Run
 
 Activate virtual environment:
+onboarding_env\Scripts\Activate
+Run script:
+
+python onboard.py
+
+Verbose mode:
+
+python onboard.py --verbose
+
+Auto-fix missing packages:
+
+python onboard.py --fix
+
+
+## Pylint Score
+Final score: 9.5/10
